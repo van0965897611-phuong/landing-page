@@ -1,4 +1,4 @@
-[![][gpc-logo]][gpc-url]
+Trantran[![][gpc-logo]][gpc-url]
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-0c7453)](https://github.com/globalprivacycontrol/landing-page/blob/master/LICENSE)
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-0c7453.svg)](CODE_OF_CONDUCT.md)
 [![Twitter](https://img.shields.io/twitter/follow/globalprivctrl.svg?style=social&label=Follow)](https://twitter.com/intent/follow?screen_name=globalprivctrl)
